@@ -1,4 +1,4 @@
-# Hi, I'm Your P Gururaj 👋
+# Hi, I'm Your Guru 👋
 
 🎓 Computer Science & Engineering Student
 
